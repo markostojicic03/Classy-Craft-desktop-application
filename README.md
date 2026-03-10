@@ -1,13 +1,13 @@
 # Classy Craft – UML Modeling Desktop Application
 
-## 📌 Project Overview
+## Project Overview
 **Classy Craft** is a robust desktop application developed as part of the **"Software Design"** curriculum. Built using the **Java Maven framework**, the primary goal of this project was to implement and master complex software design patterns within a strictly structured **MVC (Model-View-Controller)** architecture.
 
 While the interface allows for the intuitive creation of **UML Class Diagrams**, the underlying engine is a showcase of clean code principles, ensuring a scalable and maintainable codebase for architectural visualization.
 
 ---
 
-## 🏗️ Architectural Design Patterns
+## Architectural Design Patterns
 The core strength of Classy Craft lies in its rigorous application of behavioral, creational, and structural design patterns:
 
 * **Singleton:** Ensures centralized management of the application state and configuration.
@@ -19,7 +19,7 @@ The core strength of Classy Craft lies in its rigorous application of behavioral
 
 ---
 
-## 🛠️ Key Functionalities
+## Key Functionalities
 The application provides a comprehensive toolkit for software architects and developers:
 
 ### **1. Project Management**
@@ -28,8 +28,7 @@ The application provides a comprehensive toolkit for software architects and dev
 
 ### **2. Class Modeling & Editing**
 * **Create & Customize:** Add classes with specific attributes, methods, and visibility modifiers.
-* **Visual Refinement:** Move components, edit colors, change text, and center the map around a specific central class.
-* **Templates:** Create and apply custom templates to maintain a consistent visual style.
+* **Visual Refinement:** Move components, change text, and center the map around a specific central class.
 
 ### **3. Relationship Mapping**
 * Draw logical associations, dependencies, and inheritance links between components to define a clear system hierarchy.
@@ -40,7 +39,7 @@ The application provides a comprehensive toolkit for software architects and dev
 
 ---
 
-## 🚀 Execution & Technical Requirements
+## Execution & Technical Requirements
 Classy Craft is a standalone desktop utility. To run the application, follow these steps:
 
 1.  **Clone the repository** to your local machine.
